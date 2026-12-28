@@ -6,3 +6,12 @@ Sistema informatizado para casa de leilões em Java com cadastro, listagem, regi
 - Java (Apache NetBeans IDE 30)
 - MySQL (XAMPP / banco uc11)
 - Git e GitHub
+## Funcionalidades implementadas (Atividade 2)
+- Tela principal definida como cadastroVIEW
+- Cadastro de produtos no banco uc11 com mensagem de feedback (sucesso/erro)
+- Listagem completa de produtos na tela listagemVIEW
+
+## Funcionalidades implementadas (Atividade 2)
+- Tela principal definida como cadastroVIEW
+- Cadastro de produtos no banco uc11 com mensagem de feedback (sucesso/erro)
+- Listagem completa de produtos na tela listagemVIEW
